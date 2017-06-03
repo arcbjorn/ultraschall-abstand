@@ -1,0 +1,47 @@
+Ultraschall Abstandsmesser - Schaltplan
+========================================
+
+Komponenten:
+- Arduino Uno
+- HC-SR04 Ultraschall-Sensor
+- Piezo-Summer (Buzzer)
+- 3 LEDs (Grün, Gelb, Rot)
+- 3x 220Ω Widerstände
+- Steckbrett
+- Jumper-Kabel
+
+Verbindungen:
+-------------
+
+HC-SR04 Ultraschall-Sensor:
+  VCC  ------- 5V (Arduino)
+  TRIG ------- Pin 9 (Arduino)
+  ECHO ------- Pin 10 (Arduino)
+  GND  ------- GND (Arduino)
+
+Piezo-Summer:
+  (+) ------- Pin 8 (Arduino)
+  (-) ------- GND (Arduino)
+
+LED Grün:
+  Pin 5 (Arduino) ------- 220Ω ------- LED (+) ------- GND
+
+LED Gelb:
+  Pin 6 (Arduino) ------- 220Ω ------- LED (+) ------- GND
+
+LED Rot:
+  Pin 7 (Arduino) ------- 220Ω ------- LED (+) ------- GND
+
+Hinweise:
+---------
+- HC-SR04 arbeitet mit 5V
+- Piezo-Summer kann aktiv oder passiv sein
+- LEDs müssen mit Widerständen betrieben werden
+- Achten Sie auf korrekte LED-Polarität (+ und -)
+
+Anwendungsbeispiele:
+-------------------
+- Einparkhilfe für Fahrzeuge
+- Abstandswarner
+- Füllstandsmessung
+- Hinderniserkennung für Roboter
